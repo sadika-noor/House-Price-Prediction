@@ -113,7 +113,7 @@ Install the required dependencies:
 pip install -r requirements.txt
 ```
 
-Open `House_Price_Prediction_V7_Final.ipynb` using Jupyter Notebook or Google Colab.
+Open `House_Price_Prediction.ipynb` using Jupyter Notebook or Google Colab.
 
 Ensure the required datasets are available and execute the notebook sequentially.
 
