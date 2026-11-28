@@ -1,0 +1,28 @@
+# Competition datasets and prediction files
+data/
+submission*.csv
+**/submission*.csv
+**/residual_analysis*.csv
+
+# Generated outputs
+optimized_outputs/
+v7_outputs/
+catboost_info/
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+kaggle.json
+
+# Operating system
+.DS_Store
+Thumbs.db
